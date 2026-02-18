@@ -1,15 +1,54 @@
-# Welcome to My GitHub Profile!
+# 🚀 Amresh Kumar
 
-Hi there! 👋 I’m a **Senior Web Developer** with a passion for building high-quality, scalable web applications. While I officially work as a front-end specialist, my experience and skills extend to full-stack development, and I enjoy working across both front-end and back-end technologies to deliver complete solutions.
+### Engineering Lead | Full-Stack Architect | Production Systems Builder
 
-## What I Do:
-- Build modular and scalable front-end architectures using Angular and other modern frameworks.
-- Implement **Micro Frontends** to decouple and scale web applications efficiently.
-- Focus on performance optimization and best practices to ensure fast and smooth user experiences.
-- Collaborate with cross-functional teams to deliver high-quality, enterprise-level software solutions.
+I design and build scalable, production-grade web platforms with a strong focus on system design, code quality, and release ownership.
 
-## Featured Projects:
-- 
+Currently working as a **Tech Lead**, contributing to both architecture decisions and hands-on feature development across frontend, backend, and deployment pipelines.
 
-## Get In Touch:
-Feel free to explore my repositories and check out some of the work I’ve done. If you’re interested in collaborating or have any questions, feel free to reach.
+## 🛠 Tech Stack
+
+**Frontend**
+
+* Angular
+* React
+
+**Backend**
+
+* Node.js
+* Python
+* REST APIs
+
+**Database**
+
+* PostgreSQL
+
+**DevOps & Infrastructure**
+
+* CI/CD pipelines
+* Docker
+* Kubernetes
+* Production Release Management
+
+## 🧠 What I Focus On
+
+* Scalable system design
+* Clean architecture & governance
+* Code review standards
+* Micro-frontend applications
+* Performance optimization
+* Reliable production deployments
+
+## 🔎 Engineering Philosophy
+
+* Systems should be **scalable from day one**
+* Code should be **reviewable, maintainable, and predictable**
+* Releases should be **boring and stable**
+* Architecture should support **long-term evolution**
+
+## 📈 Current Interests
+
+* Cloud-native architectures
+* Observability & monitoring systems
+* AI-integrated applications
+* Platform engineering practices
